@@ -1,0 +1,14 @@
+C:\Personal\Project\TestFileGenartate\TestFileGenartate\TestFileGenartate\bin\Debug\net8.0\TestFileGenartate.exe
+C:\Personal\Project\TestFileGenartate\TestFileGenartate\TestFileGenartate\bin\Debug\net8.0\TestFileGenartate.deps.json
+C:\Personal\Project\TestFileGenartate\TestFileGenartate\TestFileGenartate\bin\Debug\net8.0\TestFileGenartate.runtimeconfig.json
+C:\Personal\Project\TestFileGenartate\TestFileGenartate\TestFileGenartate\bin\Debug\net8.0\TestFileGenartate.dll
+C:\Personal\Project\TestFileGenartate\TestFileGenartate\TestFileGenartate\bin\Debug\net8.0\TestFileGenartate.pdb
+C:\Personal\Project\TestFileGenartate\TestFileGenartate\TestFileGenartate\obj\Debug\net8.0\TestFileGenartate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Personal\Project\TestFileGenartate\TestFileGenartate\TestFileGenartate\obj\Debug\net8.0\TestFileGenartate.AssemblyInfoInputs.cache
+C:\Personal\Project\TestFileGenartate\TestFileGenartate\TestFileGenartate\obj\Debug\net8.0\TestFileGenartate.AssemblyInfo.cs
+C:\Personal\Project\TestFileGenartate\TestFileGenartate\TestFileGenartate\obj\Debug\net8.0\TestFileGenartate.csproj.CoreCompileInputs.cache
+C:\Personal\Project\TestFileGenartate\TestFileGenartate\TestFileGenartate\obj\Debug\net8.0\TestFileGenartate.dll
+C:\Personal\Project\TestFileGenartate\TestFileGenartate\TestFileGenartate\obj\Debug\net8.0\refint\TestFileGenartate.dll
+C:\Personal\Project\TestFileGenartate\TestFileGenartate\TestFileGenartate\obj\Debug\net8.0\TestFileGenartate.pdb
+C:\Personal\Project\TestFileGenartate\TestFileGenartate\TestFileGenartate\obj\Debug\net8.0\TestFileGenartate.genruntimeconfig.cache
+C:\Personal\Project\TestFileGenartate\TestFileGenartate\TestFileGenartate\obj\Debug\net8.0\ref\TestFileGenartate.dll
